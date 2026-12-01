@@ -1,0 +1,227 @@
+* {
+  padding: o;
+  margin: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  background-color: #0f0f0f;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 7%;
+}
+main {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+}
+.first :nth-child(2) {
+  color: red;
+}
+.first sup {
+  font-size: x-small;
+}
+.first {
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 19px;
+  padding-top: 12px;
+}
+.second {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.second div {
+  background-color: #222222;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  height: 32px;
+  width: 380px;
+  padding: 15px;
+  border-radius: 35px;
+  justify-content: end;
+  margin-left: 0px;
+}
+
+.second input {
+  width: 350px;
+  height: 30px;
+  border-top-left-radius: 35px;
+  border-bottom-left-radius: 35px;
+  border: none;
+  outline: none;
+  color: white;
+  margin: 0;
+  padding-left: 0;
+  background-color: #222222;
+}
+.second div svg {
+  font-size: 400;
+  height: 40px;
+  width: 25px;
+  color: white;
+}
+span {
+  height: 40px;
+  width: 45px;
+  background-color: #222222;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mic {
+  color: white;
+  height: 20px;
+  width: 35px;
+}
+.third {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-right: 10px;
+}
+.third div {
+  color: white;
+  background-color: #3f3f3f;
+  height: 30px;
+  width: 90px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+}
+.third img {
+  height: 30px;
+  border-radius: 50px;
+}
+.third svg {
+  height: 20px;
+  color: white;
+  width: 35px;
+}
+.left {
+  color: white;
+  width: 15%;
+}
+.home {
+  border-bottom: 1px solid #222222;
+}
+.aside {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 5px;
+  padding-left: 15px;
+}
+
+.aside img {
+  height: 20px;
+  border-radius: 50px;
+}
+.subscription {
+  border-bottom: 1px solid #222222;
+}
+.you {
+  border-bottom: 1px solid #222222;
+}
+.explore {
+  border-bottom: 1px solid #222222;
+}
+.more {
+  border-bottom: 1px solid #222222;
+}
+.flag {
+  border-bottom: 1px solid #222222;
+}
+#yticon {
+  color: red;
+}
+.about {
+  font-size: small;
+}
+.right {
+  width: 85%;
+}
+.chose1 {
+  color: white;
+  background-color: #222222;
+  /* height: 30px; */
+  /* width: 60px; */
+  flex-shrink: 0;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 6px;
+}
+.chose2 {
+  color: white;
+  padding: 3px 6px;
+  flex-shrink: 0;
+  background-color: #222222;
+  /* height: 30px; */
+  /* width: 90px; */
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.chose {
+  display: flex;
+  align-items: center;
+  justify-content: space-start;
+  padding-right: 10px;
+  gap: 10px;
+  height: 4%;
+}
+.chose p:hover {
+  background-color: #3f3f3f;
+  cursor: pointer;
+}
+.card1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  gap: 10px;
+}
+.card1 div img {
+  height: 300px;
+  width: 400px;
+  border-radius: 20px;
+}
+.iconshort {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  padding-left: 40px;
+  gap: 10px;
+  color: white;
+}
+.iconshort svg {
+  height: 20px;
+  width: 20px;
+  color: red;
+}
+.shortvideo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  gap: 10px;
+  width: 85%;
+}
+.shortvideo div img {
+  border-radius: 15px;
+}
